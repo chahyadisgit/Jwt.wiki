@@ -23,7 +23,7 @@ adalah sebuah URL yang dikemas dengan aman untuk mewakili klaim transaksi 2 buah
 <li>token format (signingInput: &lt;header&gt;.&lt;claim&gt;)</li>
 <li>signature</li>
 <li>query string (qsh)</li>
-<li>(optional) the issuer of the claim (iss)</li>
+<li><i>(optional)</i> the issuer of the claim (iss)</li>
 <li>expiration token</li>
 </ul>
 </li>
