@@ -31,13 +31,13 @@ adalah sebuah URL yang dikemas dengan aman untuk mewakili klaim transaksi 2 buah
 ***
 ### Simulator
 <ol>
-<li>Client Simulator<br/>Feature:
+<li><b>Client Simulator</b><br/>Feature:
 <ul>
 <li>Generate Token (JwtClient)</li>
 <li>POST data ke Server, bisa menggunakan Postman untuk Chrome</li>
 </ul>
 </li>
-<li>Web Server Simulator<br/>Feature:
+<li><b>Web Server Simulator</b><br/>Feature:
 <ul>
 <li>Validasi Request</li>
 <li>Validasi Token (JwtServer)</li>
