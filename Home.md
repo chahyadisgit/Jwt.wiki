@@ -62,11 +62,16 @@ adalah sebuah URL yang dikemas dengan aman untuk mewakili klaim transaksi 2 buah
 </li>
 </ul>
 </li>
-<li><b>Web Server Simulator</b><br/>Feature:
+<li><b>Web Server Simulator</b><br/><b>Feature:</b>
 <ul>
 <li>Validasi Request</li>
 <li>Validasi Token (JwtServer)</li>
 <li>Output Result</li>
+</ul>
+<b>Setup</b>
+<ul>
+<li>Parameter,<br/><i>parameter yang dikirim oleh client</i></li>
+<li></li>
 </ul>
 </li>
 </ol>
