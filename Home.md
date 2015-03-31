@@ -29,12 +29,37 @@ adalah sebuah URL yang dikemas dengan aman untuk mewakili klaim transaksi 2 buah
 </li>
 </ol>
 ***
-### Simulator
+## Simulator
 <ol>
-<li><b>Client Simulator</b><br/>Feature:
+<li><b>Client Simulator</b><br/><b>Feature:</b>
 <ul>
 <li>Generate Token (JwtClient)</li>
 <li>POST data ke Server, bisa menggunakan Postman untuk Chrome</li>
+</ul>
+<b>Setup:</b>
+<ul>
+<li>Parameter<br/>Terbagi menjadi 2, yaitu:
+<ol>
+<li>Parameter untuk token</li>
+<li>Parameter untuk transaksi</li>
+</ol>
+</li>
+<li>URL<br>Berikut Bagian-bagian yang harus di setup:
+<ol>
+<li>Constanta<br/>BASE_URL, CONTEXT_PATH & USER_AGENT</li>
+<li>Buat class baru dengan meng-implement class IssuerKey untuk register key/identitas project</li>
+<li>UrlContextPathModel, <i>mis. url target server: http://localhost:8080/webServer/cekToken/baru/</i>
+<ul>
+<li>BaseUrl<br/><i>Domain url, mis: http://localhost:8080</i></li>
+<li>ContextPath<br/><i>Context path url, mis: /webServer</i></li>
+<li>ApiPath<br/>uri target, mis: /cekToken/baru</li>
+<li>Method,<br/>Method transaksi(POST, GET, PUT, DELETE)<br/><i>Gunakan Enumeration dari MethodEnum</i></li>
+<li>Key,<br/><i>identity project</i></li>
+<li>ExpiresAt,<br/>Kadaluarsa token, dalam second dengan type data long</li>
+</ul>
+</li>
+</ol>
+</li>
 </ul>
 </li>
 <li><b>Web Server Simulator</b><br/>Feature:
