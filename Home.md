@@ -70,8 +70,9 @@ adalah sebuah URL yang dikemas dengan aman untuk mewakili klaim transaksi 2 buah
 </ul>
 <b>Setup</b>
 <ul>
-<li>Parameter,<br/><i>parameter yang dikirim oleh client</i></li>
-<li></li>
+<li>Key,<br/>key/identitas project</li>
+<li>ConstantaVariable, <br/>DEFAULT_SHARED_KEY</li>
+<li>Output transaksi</li>
 </ul>
 </li>
 </ol>
